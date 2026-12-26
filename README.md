@@ -16,7 +16,18 @@
 
 #### <samp>🔭 Senior Software Engineer at [Freshworks](https://www.freshworks.com)
 
-<samp>TODO: Add details :)
+I build and write about cloud-native tools, developer workflows, and cross-platform applications.
+
+##
+
+### <samp>📌 Featured Projects
+
+| Project | Description |
+| --- | --- |
+| [K8s Diagnostics MCP Server](https://github.com/himanshusharma89/k8s-diagnostics-mcp-server) | Go server that helps AI assistants diagnose Kubernetes pods, logs, and cluster health |
+| [darkdown-to-markdown](https://github.com/himanshusharma89/darkdown-to-markdown) | Node.js tool for migrating Darkdown content to GitBook-compatible Markdown |
+| [relic_bazaar](https://github.com/himanshusharma89/relic_bazaar) | Retro-themed Flutter e-commerce app for antiques |
+| [Flutter-Blog-App](https://github.com/himanshusharma89/Flutter-Blog-App) | Flutter and Firebase app for creating and reading blog posts |
 
 ##
 
@@ -60,7 +71,7 @@
 
 ##
 
-<samp> Here's my website built Flutter Web [himanshusharma.tech](https://himanshusharma.tech)
+<samp> Here's my website: [himanshusharma.tech](https://himanshusharma.tech)
 
 <samp> While I’m an open-source enthusiast, I continually explore new tools, technologies, and ways to make meaningful contributions.
 
@@ -73,6 +84,7 @@
 #### <samp>Programming Languages & Databases
 
 ![Dart](https://img.shields.io/badge/Dart-2bb7f6?style=flat-square&logo=Dart&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=ffffff)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-%23F7DF1C?style=flat-square&logo=javascript&logoColor=000000&labelColor=%23F7DF1C&color=%23FFCE5A)
 ![Shell Scripting](https://img.shields.io/badge/Shell_Script-121011?style=flat-square&logo=gnu-bash&logoColor=white)
@@ -81,6 +93,7 @@
 
 #### <samp>Tools & Frameworks
 
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-47c5fb?style=flat-square&logo=Flutter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=Git&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-ffcb2c?style=flat-square&logo=Firebase&logoColor=white)
