@@ -1,13 +1,13 @@
 <p align="center">
-  <samp><b>Hey there! 👋</b>
+  <samp><b>Hey there! 👋</b></samp>
 </p>
 
 <h1 align="center">
-  <samp>I am Himanshu Sharma
+  <samp>I am Himanshu Sharma</samp>
 </h1>
 
 <p align="center">
-  <samp>A Senior Software Engineer & Technical Writer passionate about cloud-native technologies, open-source projects, and delivering scalable solutions.
+  <samp>A Senior Software Engineer & Technical Writer passionate about cloud-native technologies, open-source projects, and delivering scalable solutions.</samp>
 </p>
 
 ##
@@ -33,7 +33,7 @@ I build and write about cloud-native tools, developer workflows, and cross-platf
 
 ### <samp>🚀 What I’ve Written About
 
-<samp>In the past, I contributed articles to [Improving](https://www.infracloud.io/blogs/), [LogRocket](https://blog.logrocket.com/author/himanshusharma/), [100ms](https://www.100ms.live/blog/clubhouse-clone-flutter) and continue to jot topics up for the [Flutter Community](https://medium.com/@himanshusharma89). I enjoy sharing insights on various topics technologies, and helping developers solve problems.
+I have contributed articles to [InfraCloud](https://www.infracloud.io/blogs/), [LogRocket](https://blog.logrocket.com/author/himanshusharma/), and [100ms](https://www.100ms.live/blog/clubhouse-clone-flutter), and I continue to write for the [Flutter Community](https://medium.com/@himanshusharma89). I enjoy sharing insights on various technologies and helping developers solve problems.
 
 ##
 
@@ -54,14 +54,14 @@ I build and write about cloud-native tools, developer workflows, and cross-platf
 
 #### <samp>⚡ Community Organizer
 
-<samp>Beyond my contributions, I help co-organize the [Flutter Chandigarh](https://flutterchd.web.app) & [Flutter India](https://flutterindia.dev/) communities to grow learning, collaboration, and growth among developers across India.
+<samp>Beyond my contributions, I help co-organize the [Flutter Chandigarh](https://flutterchd.web.app) & [Flutter India](https://flutterindia.dev/) communities to encourage learning and collaboration among developers across India.
 
 ##
 
 ### <samp>🏆 Recent Highlights
 
 #### <samp>[darkdown-to-markdown NPM Package](https://www.npmjs.com/package/darkdown-to-markdown)
-<samp>A node package which converts darkdown to GitBook readable markdown format with comprehensive migration tools. NPM Package
+A Node.js package that converts Darkdown to GitBook-compatible Markdown, with tools for migrating existing content.
 
 #### <samp>[How to Build Your Own MCP Server](https://www.infracloud.io/blogs/build-your-own-mcp-server/)
 <samp>A step-by-step guide to building Model Context Protocol (MCP) servers for AI-driven workflows.
@@ -89,7 +89,7 @@ I build and write about cloud-native tools, developer workflows, and cross-platf
 ![JavaScript](https://img.shields.io/badge/-JavaScript-%23F7DF1C?style=flat-square&logo=javascript&logoColor=000000&labelColor=%23F7DF1C&color=%23FFCE5A)
 ![Shell Scripting](https://img.shields.io/badge/Shell_Script-121011?style=flat-square&logo=gnu-bash&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4ba94e?style=flat-square&logo=MongoDB&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-ElasticSearch-005571?style=flat&logo=elasticsearch)
+![Elasticsearch](https://img.shields.io/badge/-ElasticSearch-005571?style=flat&logo=elasticsearch)
 
 #### <samp>Tools & Frameworks
 
@@ -97,7 +97,7 @@ I build and write about cloud-native tools, developer workflows, and cross-platf
 ![Flutter](https://img.shields.io/badge/Flutter-47c5fb?style=flat-square&logo=Flutter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=Git&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-ffcb2c?style=flat-square&logo=Firebase&logoColor=white)
-![AWS Amplify](https://img.shields.io/badge/AWS_Amplify-ffcb2c?style=flat-square&logo=AWS-Amplify&logoColor=white)
+![AWS Amplify](https://img.shields.io/badge/AWS_Amplify-FF9900?style=flat-square&logo=awsamplify&logoColor=white)
 ![Nodejs](https://img.shields.io/badge/Nodejs-62b059?style=flat-square&logo=Node.js&logoColor=white)
 ![Github Actions](https://img.shields.io/badge/Github_Actions-2088FF?style=flat-square&logo=Github-Actions&logoColor=ffffff)
 ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=Apache%20Airflow&logoColor=white)
@@ -145,7 +145,7 @@ No activity tracked
 
 <a href="https://stackexchange.com/users/15998609"><img src="https://stackexchange.com/users/flair/15998609.png?theme=dark" width="208" height="58" alt="profile for Himanshu Sharma on Stack Exchange, a network of free, community-driven Q&amp;A sites" title="profile for Himanshu Sharma on Stack Exchange, a network of free, community-driven Q&amp;A sites"></a>
 
-![](https://visitor-badge.glitch.me/badge?page_id=himanshusharma89.himanshusharma89)
+![Profile visitors](https://komarev.com/ghpvc/?username=himanshusharma89&label=Profile%20views)
 
 
 
